@@ -1,0 +1,268 @@
+{
+"users": [
+    {
+      "id": "cd9d",
+      "name": "juan",
+      "email": "juan@juan.com",
+      "password": "12345",
+      "role": "user"
+    },
+    {
+      "id": "cd9l",
+      "name": "pedro",
+      "email": "admin@admin.com",
+      "password": "12345",
+      "role": "admin"
+    },
+    {
+      "id": "01fc",
+      "name": "carlos",
+      "email": "carlos@carlos.com",
+      "password": "12345",
+      "role": "user"
+    }
+  ],
+
+"products": [
+    {
+      "id": 1,
+      "title": "Memoria RAM 16GB",
+      "description": "Memoria RAM DDR4 de alto rendimiento",
+      "price": 85,
+      "stock": 40,
+      "image": "https://i.pinimg.com/1200x/f1/1a/ea/f11aeab4d5dac6953735b5712b83acef.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Disco SSD 1TB",
+      "description": "Unidad SSD rápida y silenciosa",
+      "price": 120,
+      "stock": 30,
+      "image": "https://i.pinimg.com/736x/bb/37/27/bb37278d9edebbe90099a068295f5618.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Teclado Mecánico",
+      "description": "Teclado RGB switches azules",
+      "price": 65,
+      "stock": 25,
+      "image": "https://i.pinimg.com/1200x/a0/6a/5f/a06a5f502aeaff5586034183ae2608b8.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Mouse Gamer",
+      "description": "Mouse óptico 7200 DPI",
+      "price": 35,
+      "stock": 50,
+      "image": "https://i.pinimg.com/736x/69/50/82/695082caa33e275191ef8ee05bd9b316.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Monitor 24''",
+      "description": "Monitor Full HD 75Hz",
+      "price": 180,
+      "stock": 15,
+      "image": "https://i.pinimg.com/736x/ad/50/61/ad50613e9c4467c7a5cf642502d1d83c.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Memoria RAM 16GB",
+      "description": "Memoria RAM DDR4 de alto rendimiento",
+      "price": 85,
+      "stock": 40,
+      "image": "https://i.pinimg.com/1200x/f1/1a/ea/f11aeab4d5dac6953735b5712b83acef.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Disco SSD 1TB",
+      "description": "Unidad SSD rápida y silenciosa",
+      "price": 120,
+      "stock": 30,
+      "image": "https://i.pinimg.com/736x/bb/37/27/bb37278d9edebbe90099a068295f5618.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Teclado Mecánico",
+      "description": "Teclado RGB switches azules",
+      "price": 65,
+      "stock": 25,
+      "image": "https://i.pinimg.com/1200x/a0/6a/5f/a06a5f502aeaff5586034183ae2608b8.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Mouse Gamer",
+      "description": "Mouse óptico 7200 DPI",
+      "price": 35,
+      "stock": 50,
+      "image": "https://i.pinimg.com/736x/69/50/82/695082caa33e275191ef8ee05bd9b316.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Monitor 24''",
+      "description": "Monitor Full HD 75Hz",
+      "price": 180,
+      "stock": 15,
+      "image": "https://i.pinimg.com/736x/ad/50/61/ad50613e9c4467c7a5cf642502d1d83c.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Memoria RAM 16GB",
+      "description": "Memoria RAM DDR4 de alto rendimiento",
+      "price": 85,
+      "stock": 40,
+      "image": "https://i.pinimg.com/1200x/f1/1a/ea/f11aeab4d5dac6953735b5712b83acef.jpg"
+    },
+    {
+      "id": 12,
+      "title": "Disco SSD 1TB",
+      "description": "Unidad SSD rápida y silenciosa",
+      "price": 120,
+      "stock": 30,
+      "image": "https://i.pinimg.com/736x/bb/37/27/bb37278d9edebbe90099a068295f5618.jpg"
+    },
+    {
+      "id": 13,
+      "title": "Teclado Mecánico",
+      "description": "Teclado RGB switches azules",
+      "price": 65,
+      "stock": 25,
+      "image": "https://i.pinimg.com/1200x/a0/6a/5f/a06a5f502aeaff5586034183ae2608b8.jpg"
+    },
+    {
+      "id": 14,
+      "title": "Mouse Gamer",
+      "description": "Mouse óptico 7200 DPI",
+      "price": 35,
+      "stock": 50,
+      "image": "https://i.pinimg.com/736x/69/50/82/695082caa33e275191ef8ee05bd9b316.jpg"
+    },
+    {
+      "id": 15,
+      "title": "Monitor 24''",
+      "description": "Monitor Full HD 75Hz",
+      "price": 180,
+      "stock": 15,
+      "image": "https://i.pinimg.com/736x/ad/50/61/ad50613e9c4467c7a5cf642502d1d83c.jpg"
+    },
+    {
+      "id": 16,
+      "title": "Memoria RAM 16GB",
+      "description": "Memoria RAM DDR4 de alto rendimiento",
+      "price": 85,
+      "stock": 40,
+      "image": "https://i.pinimg.com/1200x/f1/1a/ea/f11aeab4d5dac6953735b5712b83acef.jpg"
+    },
+    {
+      "id": 17,
+      "title": "Disco SSD 1TB",
+      "description": "Unidad SSD rápida y silenciosa",
+      "price": 120,
+      "stock": 30,
+      "image": "https://i.pinimg.com/736x/bb/37/27/bb37278d9edebbe90099a068295f5618.jpg"
+    },
+    {
+      "id": 18,
+      "title": "Teclado Mecánico",
+      "description": "Teclado RGB switches azules",
+      "price": 65,
+      "stock": 25,
+      "image": "https://i.pinimg.com/1200x/a0/6a/5f/a06a5f502aeaff5586034183ae2608b8.jpg"
+    },
+    {
+      "id": 19,
+      "title": "Mouse Gamer",
+      "description": "Mouse óptico 7200 DPI",
+      "price": 35,
+      "stock": 50,
+      "image": "https://i.pinimg.com/736x/69/50/82/695082caa33e275191ef8ee05bd9b316.jpg"
+    },
+    {
+      "id": 20,
+      "title": "Monitor 24''",
+      "description": "Monitor Full HD 75Hz",
+      "price": 180,
+      "stock": 15,
+      "image": "https://i.pinimg.com/736x/ad/50/61/ad50613e9c4467c7a5cf642502d1d83c.jpg"
+    },
+    {
+      "id": 21,
+      "title": "Memoria RAM 16GB",
+      "description": "Memoria RAM DDR4 de alto rendimiento",
+      "price": 85,
+      "stock": 40,
+      "image": "https://i.pinimg.com/1200x/f1/1a/ea/f11aeab4d5dac6953735b5712b83acef.jpg"
+    },
+    {
+      "id": 22,
+      "title": "Disco SSD 1TB",
+      "description": "Unidad SSD rápida y silenciosa",
+      "price": 120,
+      "stock": 30,
+      "image": "https://i.pinimg.com/736x/bb/37/27/bb37278d9edebbe90099a068295f5618.jpg"
+    },
+    {
+      "id": 23,
+      "title": "Teclado Mecánico",
+      "description": "Teclado RGB switches azules",
+      "price": 65,
+      "stock": 25,
+      "image": "https://i.pinimg.com/1200x/a0/6a/5f/a06a5f502aeaff5586034183ae2608b8.jpg"
+    },
+    {
+      "id": 24,
+      "title": "Mouse Gamer",
+      "description": "Mouse óptico 7200 DPI",
+      "price": 35,
+      "stock": 50,
+      "image": "https://i.pinimg.com/736x/69/50/82/695082caa33e275191ef8ee05bd9b316.jpg"
+    },
+    {
+      "id": 25,
+      "title": "Monitor 24''",
+      "description": "Monitor Full HD 75Hz",
+      "price": 180,
+      "stock": 15,
+      "image": "https://i.pinimg.com/736x/ad/50/61/ad50613e9c4467c7a5cf642502d1d83c.jpg"
+    },
+    {
+      "id": 26,
+      "title": "Memoria RAM 16GB",
+      "description": "Memoria RAM DDR4 de alto rendimiento",
+      "price": 85,
+      "stock": 40,
+      "image": "https://i.pinimg.com/1200x/f1/1a/ea/f11aeab4d5dac6953735b5712b83acef.jpg"
+    },
+    {
+      "id": 27,
+      "title": "Disco SSD 1TB",
+      "description": "Unidad SSD rápida y silenciosa",
+      "price": 120,
+      "stock": 30,
+      "image": "https://i.pinimg.com/736x/bb/37/27/bb37278d9edebbe90099a068295f5618.jpg"
+    },
+    {
+      "id": 28,
+      "title": "Teclado Mecánico",
+      "description": "Teclado RGB switches azules",
+      "price": 65,
+      "stock": 25,
+      "image": "https://i.pinimg.com/1200x/a0/6a/5f/a06a5f502aeaff5586034183ae2608b8.jpg"
+    },
+    {
+      "id": 29,
+      "title": "Mouse Gamer",
+      "description": "Mouse óptico 7200 DPI",
+      "price": 35,
+      "stock": 50,
+      "image": "https://i.pinimg.com/736x/69/50/82/695082caa33e275191ef8ee05bd9b316.jpg"
+    },
+    {
+      "id": 30,
+      "title": "Monitor 24''",
+      "description": "Monitor Full HD 75Hz",
+      "price": 180,
+      "stock": 15,
+      "image": "https://i.pinimg.com/736x/ad/50/61/ad50613e9c4467c7a5cf642502d1d83c.jpg"
+    }
+  ]
+}

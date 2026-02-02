@@ -1,0 +1,49 @@
+.cont .usuario-logged {
+    display: flex;
+}
+.contenedor-productos {
+    background: linear-gradient(to right, #f2f2f2, #8e8e8e);
+    width: 100%;
+    max-height: 760px;
+    overflow-y: auto;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 1.1rem;
+    justify-content: flex-start;
+    gap: 1rem;
+}
+.bg-gradient-gray {
+  background: linear-gradient(to right, #f2f2f2, #8e8e8e);
+}
+/* -------- cards-------- */
+
+.contenedor-productos .card {
+    width: 380px;
+    height: 480px;
+    margin: auto;
+    display: flex;
+    background-color: #fff;
+    justify-content: center;
+    align-items: center;
+}
+.card img {
+    width: 70%;
+    border-radius: 12px;
+    margin: 12px 0px;
+}
+.icon-control {
+  font-size: 20px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.qty-btn {
+  margin: 0 0.5rem;
+  padding: 4px 10px;
+}
+/*  */
+.contenedor-carrito {
+    width: 100%;
+    max-height: 700px;
+    background-color: rgb(191, 242, 191);
+}
